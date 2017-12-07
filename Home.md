@@ -23,10 +23,10 @@ For only C++ language now.
 ### Buggy
 
 - [x] Avoid unsigned data types
-- [ ] Prefer size of(varname) to size of(type)
+- [ ] Prefer sizeof(varname) to sizeof(type)
 - [ ] Destroy objects in orderly in the destructor
 - [x] Avoid using namespace directive
-- [ ] Define a guard or pragma at the beginnig of every header
+- [ ] Define a guard or pragma at the beginning of every header
 
 ### Performance
 
