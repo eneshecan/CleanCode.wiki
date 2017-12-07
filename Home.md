@@ -20,7 +20,7 @@ For only C++ language now.
 - [ ] Suggest **auto** keyword where data type is very long
 - [ ] Suggest typedef for often used data types consist of multiple types
 	
-### Buggy
+### Prevent Bugs
 
 - [x] Avoid unsigned data types
 - [ ] Prefer sizeof(varname) to sizeof(type)
