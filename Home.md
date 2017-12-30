@@ -14,7 +14,7 @@ For only C++ language now.
 - [x] Suggest that braces should exist in a line on their own to indicate them as a sign of scope
 - [ ] Alignment of similar data types
 - [x] Analyze length of methods
-- [ ] Variable namings
+- [x] Check namings
 - [ ] const keyword usage
 - [x] Encourage less commenting by suggesting using explanatory names
 - [ ] Suggest **auto** keyword where data type is very long
